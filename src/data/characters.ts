@@ -14,7 +14,23 @@ export const characters: Character[] = [
     name: 'Black Swan',
     description: 'Graceful, mysterious and quietly extraordinary.',
     category: 'Birds',
-    image: 'characters/BlackSwan.png',
+    image: 'characters/BlackSwan.gif',
     available: true,
   },
-];;
+{
+    id: 'Froggie',
+    name: 'Frog',
+    description: 'A cheerful and energetic little frog.',
+    category: 'Amphibians',
+    image: 'characters/Frog.gif',
+    available: true,
+},
+{
+    id: 'Koi',
+    name: 'Koi Fish',
+    description: 'A cheerful and energetic little fish.',
+    category: 'Fish',
+    image: 'characters/Koi.gif',
+    available: true,
+},
+];

@@ -1,4 +1,4 @@
-import CharGallery from './components/charactersGallery';
+import CharactersGallery from './components/charactersGallery';
 
 function App() {
   return (
@@ -22,7 +22,7 @@ function App() {
           </a>
         </section>
 
-        <charactersGallery />
+        <CharactersGallery />
       </main>
 
       <footer>

@@ -1,7 +1,8 @@
 import { characters } from '../data/characters';
-import CharCard from './charactersCard';
+import CharactersCard from './charactersCard';
 
-function CharGallery() {
+
+export default function charactersGallery() {
   return (
     <section className="gallery" id="collection">
       <div className="section-heading">
@@ -11,15 +12,13 @@ function CharGallery() {
       </div>
 
       <div className="character-grid">
-        {characters.map((characters) => (
-          <CharCard
-            key={characters.id}
-            character={characters}
+        {characters.map((character) => (
+          <CharactersCard
+            key={character.id}
+            character={character}
           />
         ))}
       </div>
     </section>
   );
 }
-
-export default CharGallery;

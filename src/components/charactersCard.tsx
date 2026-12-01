@@ -2,13 +2,13 @@
 import type { Character } from '../data/characters';
 import CopyEmbedButton from './CopyEmbedButton';
 
-interface CharacterCardProps {
+interface CharactersCardProps {
   character: Character;
 }
 
-export default function CharacterCard({
+export default function charactersCard({
   character,
-}: CharacterCardProps) {
+}: CharactersCardProps) {
 
   const imageUrl =
     `${import.meta.env.BASE_URL}${character.image}`;
