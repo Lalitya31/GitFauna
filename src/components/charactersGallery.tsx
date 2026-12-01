@@ -1,0 +1,25 @@
+import { characters } from '../data/characters';
+import CharCard from './charactersCard';
+
+function CharGallery() {
+  return (
+    <section className="gallery" id="collection">
+      <div className="section-heading">
+        <p className="eyebrow">THE COLLECTION</p>
+        <h2>Find your little companion.</h2>
+        <p>Choose a character to bring your GitHub profile to life.</p>
+      </div>
+
+      <div className="character-grid">
+        {characters.map((characters) => (
+          <CharCard
+            key={characters.id}
+            character={characters}
+          />
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export default CharGallery;
