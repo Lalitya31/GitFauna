@@ -272,6 +272,12 @@ main {
   font-weight: 700;
 }
 
+.copy-error {
+  color: #ff8585;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
 @media (max-width: 800px) {
   main {
     padding: 0 5%;

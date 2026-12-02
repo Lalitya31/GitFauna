@@ -1,4 +1,6 @@
 
+import { useState } from 'react';
+
 interface CopyEmbedButtonProps {
   markdown: string;
   disabled?: boolean;
@@ -8,23 +10,43 @@ export default function CopyEmbedButton({
   markdown,
   disabled = false,
 }: CopyEmbedButtonProps) {
+  const [copied, setCopied] = useState(false);
+  const [error, setError] = useState(false);
 
   const copyMarkdown = async () => {
     try {
       await navigator.clipboard.writeText(markdown);
-      alert('Markdown copied! Add it to your GitHub README.');
+      setCopied(true);
+      setError(false);
+
+      setTimeout(() => {
+        setCopied(false);
+      }, 2000);
     } catch {
-      alert('Unable to copy. Please check browser permissions.');
+      setError(true);
+      setCopied(false);
     }
   };
 
   return (
-    <button
-      className="copy-button"
-      onClick={copyMarkdown}
-      disabled={disabled}
-    >
-      {disabled ? 'Coming Soon' : 'Copy Markdown'}
-    </button>
+    <div>
+      <button
+        className="copy-button"
+        onClick={copyMarkdown}
+        disabled={disabled}
+      >
+        {disabled
+          ? 'Coming Soon'
+          : copied
+          ? '✓ Copied!'
+          : 'Copy Markdown'}
+      </button>
+
+      {error && (
+        <p className="copy-error">
+          Unable to copy. Check browser permissions.
+        </p>
+      )}
+    </div>
   );
 }
