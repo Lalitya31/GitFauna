@@ -46,6 +46,14 @@ export default function CharactersCard({
           markdown={markdown}
           disabled={!character.available}
         />
+
+        <details className="embed-preview">
+          <summary>Preview embed code</summary>
+          <pre>
+            <code>{markdown}</code>
+          </pre>
+        </details>
+
       </div>
     </article>
   );

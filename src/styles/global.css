@@ -278,6 +278,42 @@ main {
   margin-top: 8px;
 }
 
+
+.embed-preview {
+  margin-top: 14px;
+  text-align: left;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 12px;
+}
+
+.embed-preview summary {
+  cursor: pointer;
+  color: #a8b5a0;
+  font-size: 13px;
+  transition: color 0.2s ease;
+}
+
+.embed-preview summary:hover {
+  color: #ffffff;
+}
+
+.embed-preview pre {
+  margin-top: 12px;
+  padding: 12px;
+  background: #151a16;
+  border-radius: 6px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.embed-preview code {
+  color: #c5d5b9;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+
 @media (max-width: 800px) {
   main {
     padding: 0 5%;
