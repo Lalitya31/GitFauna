@@ -6,20 +6,19 @@ interface CharactersCardProps {
   character: Character;
 }
 
-export default function charactersCard({
+export default function CharactersCard({
   character,
 }: CharactersCardProps) {
+  const siteUrl = 'https://lalitya31.github.io/GitFauna';
 
-  const imageUrl =
-    `${import.meta.env.BASE_URL}${character.image}`;
+  const imageUrl = `${import.meta.env.BASE_URL}${character.image}`;
 
   const markdown =
-    `[![${character.name}](${imageUrl})]` +
-    `(https://lalitya31.github.io/GitFauna/#${character.id})`;
+    `[![${character.name}](${siteUrl}/${character.image})]` +
+    `(${siteUrl}/#${character.id})`;
 
   return (
     <article className="character-card">
-
       <div className="character-preview">
         {character.available ? (
           <img
@@ -48,7 +47,6 @@ export default function charactersCard({
           disabled={!character.available}
         />
       </div>
-
     </article>
   );
 }

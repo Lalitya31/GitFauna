@@ -1,4 +1,4 @@
-import CharactersGallery from './components/charactersGallery';
+import CharactersGallery from './components/CharactersGallery';
 
 function App() {
   return (

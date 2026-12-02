@@ -1,5 +1,5 @@
 import { characters } from '../data/characters';
-import CharactersCard from './charactersCard';
+import CharactersCard from './CharactersCard';
 
 
 export default function charactersGallery() {
