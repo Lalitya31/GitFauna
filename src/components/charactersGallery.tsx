@@ -1,14 +1,30 @@
+
 import { characters } from '../data/characters';
 import CharactersCard from './CharactersCard';
 
+export default function CharactersGallery() {
+  const availableCount = characters.filter(
+    (character) => character.available
+  ).length;
 
-export default function charactersGallery() {
   return (
-    <section className="gallery" id="collection">
-      <div className="section-heading">
-        <p className="eyebrow">THE COLLECTION</p>
-        <h2>Find your little companion.</h2>
-        <p>Choose a character to bring your GitHub profile to life.</p>
+    <section className="collection-section" id="collection">
+      <div className="collection-heading">
+        <div>
+          <p className="eyebrow">THE COLLECTION</p>
+          <h2>Find your little companion.</h2>
+        </div>
+
+        <div className="collection-description">
+          <p>
+            Each one has a personality of its own.
+            Pick the one that belongs on your profile.
+          </p>
+
+          <span>
+            {String(availableCount).padStart(2, '0')} CHARACTERS AVAILABLE
+          </span>
+        </div>
       </div>
 
       <div className="character-grid">
@@ -19,6 +35,12 @@ export default function charactersGallery() {
           />
         ))}
       </div>
+
+      {availableCount < characters.length && (
+        <p className="coming-soon">
+          More little creatures are finding their way here...
+        </p>
+      )}
     </section>
   );
 }
