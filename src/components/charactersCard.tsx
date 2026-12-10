@@ -18,12 +18,13 @@ export default function CharactersCard({
     `(${siteUrl}/#${character.id})`;
 
   return (
-    <article className="character-card">
+    <article className="character-card" id={character.id}>
       <div className="character-preview">
         {character.available ? (
           <img
             src={imageUrl}
             alt={`${character.name} animated character`}
+            loading="lazy"
           />
         ) : (
           <div className="artwork-placeholder">
@@ -31,6 +32,10 @@ export default function CharactersCard({
             <p>Artwork in progress</p>
           </div>
         )}
+
+        <span className="preview-label">
+          {character.available ? 'ANIMATED CHARACTER' : 'COMING SOON'}
+        </span>
       </div>
 
       <div className="character-info">
@@ -40,20 +45,23 @@ export default function CharactersCard({
 
         <h3>{character.name}</h3>
 
-        <p>{character.description}</p>
+        <p className="character-description">
+          {character.description}
+        </p>
 
-        <CopyEmbedButton
-          markdown={markdown}
-          disabled={!character.available}
-        />
+        <div className="card-actions">
+          <CopyEmbedButton
+            markdown={markdown}
+            disabled={!character.available}
+          />
+        </div>
 
         <details className="embed-preview">
-          <summary>Preview embed code</summary>
+          <summary>View embed code</summary>
           <pre>
             <code>{markdown}</code>
           </pre>
         </details>
-
       </div>
     </article>
   );
