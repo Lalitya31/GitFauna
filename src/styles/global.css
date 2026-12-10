@@ -1,26 +1,25 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
 :root {
-  font-family: 'DM Sans', sans-serif;
-  color: #e9eee7;
-  background: #101812;
+  font-family: 'IBM Plex Sans', sans-serif;
+  color: #F1E8D9;
+  background: #282321;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  --background: #101812;
-  --surface: #17231b;
-  --surface-light: #1d2b21;
-  --border: rgba(202, 222, 193, 0.13);
-  --sage: #b8d4a9;
-  --sage-dark: #8da881;
-  --cream: #e9eee7;
-  --muted: #a1aea0;
-  --serif: 'Playfair Display', serif;
+  --background: #282321;
+  --surface: #332B27;
+  --surface-light: #40352F;
+  --border: rgba(241, 232, 217, 0.14);
+  --sage: #E8BD68;
+  --sage-dark: #BD7053;
+  --cream: #F1E8D9;
+  --muted: #B9AA9B;
+  --serif: 'Fraunces', serif;
 }
-
 * {
   box-sizing: border-box;
   margin: 0;
@@ -865,4 +864,50 @@ main {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+body {
+  background:
+    radial-gradient(
+      ellipse at 75% 10%,
+      rgba(189, 112, 83, 0.12),
+      transparent 38%
+    ),
+    var(--background);
+}
+
+.navbar {
+  background: rgba(40, 35, 33, 0.94);
+}
+
+.hero-showcase {
+  background:
+    radial-gradient(
+      circle at 50% 50%,
+      rgba(232, 189, 104, 0.10),
+      transparent 65%
+    ),
+    var(--surface);
+}
+
+.character-card:hover {
+  background: #3B302A;
+}
+
+.character-preview {
+  background:
+    radial-gradient(
+      circle,
+      rgba(232, 189, 104, 0.12),
+      transparent 68%
+    ),
+    #302925;
+}
+
+.embed-preview pre {
+  background: #241F1D;
+}
+
+.step-card {
+  background: rgba(51, 43, 39, 0.75);
 }
