@@ -18,7 +18,7 @@ export const characters: Character[] = [
     available: true,
   },
 {
-    id: 'Froggie',
+    id: 'Frog',
     name: 'Frog',
     description: 'A cheerful and energetic little frog.',
     category: 'Amphibians',
@@ -27,7 +27,7 @@ export const characters: Character[] = [
 },
 {
     id: 'Koi',
-    name: 'Koi Fish',
+    name: 'Koi',
     description: 'A cheerful and energetic little fish.',
     category: 'Fish',
     image: 'characters/Koi.gif',
