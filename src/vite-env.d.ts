@@ -1,4 +1,2 @@
-export default defineConfig({
-  plugins: [react()],
-  base: '/GitFauna/',
-});
+
+/// <reference types="vite/client" />
